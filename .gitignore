@@ -1,0 +1,20 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# build / tooling
+.vite
+coverage
+playwright-report
+test-results
+
+# Capacitor native projects (regenerated via `npx cap add`)
+/ios
+/android
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea
